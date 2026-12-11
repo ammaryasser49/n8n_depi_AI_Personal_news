@@ -47,6 +47,4 @@ To run the project, configure:
 6. Deploy the frontend using a hosting platform such as Vercel.
 
 ## Developer
-**Ammar Yasser Mohamed**  
-Faculty of Engineering – Artificial Intelligence Department  
-New Ismailia National University
+**Ammar Yasser Mohamed, Ali Mohamed Ali, Hassan Mohamed Hassan, Kareem Kamal**  
